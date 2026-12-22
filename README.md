@@ -1,5 +1,9 @@
 # Secure Messenger
 
+[![Tests](https://github.com/Za1ed7/secure-messenger/actions/workflows/tests.yml/badge.svg)](https://github.com/Za1ed7/secure-messenger/actions/workflows/tests.yml)
+![CI Python](https://img.shields.io/badge/CI%20Python-3.12-blue?logo=python&logoColor=white)
+[![License](https://img.shields.io/github/license/Za1ed7/secure-messenger?label=license)](https://github.com/Za1ed7/secure-messenger/blob/main/LICENSE)
+
 A small Python client/server messaging prototype that demonstrates a hybrid cryptographic design for exchanging text messages over a TCP connection.
 
 > **Status:** educational prototype reconstructed from the source report's Appendix B. It is not production-ready and must not be used to protect real communications.
